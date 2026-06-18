@@ -6,3 +6,6 @@ console.log(myName);
 
 const sisterName = "Khushi Kumari";
 console.log(sisterName);
+
+const babuName = "Vivan Kumar";
+console.log(babuName);
